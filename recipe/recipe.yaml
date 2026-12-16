@@ -1,5 +1,5 @@
 context:
-  version: "0.43.0"
+  version: "0.43.2"
 
 package:
   name: meilisearch-python
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/m/meilisearch/meilisearch-${{ version }}.tar.gz
-    sha256: c3f578a54070e0b545f081261fe1ee47a73ae022b17d230b949d889f0d9a7e7e
+    sha256: 86bb14a3e8bb148575275dbe60cf539cbba377b38cdc5590278f79e5b966f626
 
 build:
   script: ${{ PYTHON }} -m pip install .
